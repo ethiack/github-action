@@ -1,3 +1,16 @@
+## [1.1.3](https://github.com/ethiack/github-action/compare/1.1.2...1.1.3) (2026-12-18)
+
+
+### 🦊 CI/CD
+
+* use GitHub App for semantic release authentication ([#9](https://github.com/ethiack/github-action/issues/9)) ([599c6aa](https://github.com/ethiack/github-action/commit/599c6aa988d4bcf6a5d77ab7930b282cb1ecc413))
+* **ENG-1363:** Update actions versions to resolve Node.js 20 deprecation warnings ([#10](https://github.com/ethiack/github-action/issues/10)) ([0f24df1](https://github.com/ethiack/github-action/commit/0f24df1933d0576230b5b800ea3d7f25f89148e6))
+
+
+### 🛠 Fixes
+
+* **ENG-1363:** avoid secrets in release conditional ([#12](https://github.com/ethiack/github-action/issues/12)) ([63e6c1f](https://github.com/ethiack/github-action/commit/63e6c1f526b78e00a36787e76d76c78f9868425f))
+
 ## [1.1.3-rc.1](https://github.com/ethiack/github-action/compare/1.1.2...1.1.3-rc.1) (2026-12-18)
 
 
